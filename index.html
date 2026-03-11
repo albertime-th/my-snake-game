@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪食蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Snake Game 贪食蛇游戏</h1>
+        <div class="game-info">
+            <div class="score">Score: 分数: <span id="score">0</span></div>
+            <div class="controls">
+                <button id="start-btn">Start 开始</button>
+                <button id="pause-btn" disabled>Pause 暂停</button>
+                <button id="reset-btn" disabled>Reset 重置</button>
+            </div>
+        </div>
+        <div class="game-board" id="game-board"></div>
+        <div class="instructions">
+            <h3>Instructions 游戏说明</h3>
+            <p>Use arrow keys to control the snake's movement. Eating food increases your score and snake length. 使用方向键控制蛇的移动，吃到食物可增加分数和蛇的长度。</p>
+            <p>Game over if you hit the boundary or yourself. 碰到边界或自身会游戏结束。</p>
+            <p>Press 'S' to start the game. 按 'S' 键开始游戏。</p>
+            <p>Press Space to pause/resume the game. 按空格键暂停/继续游戏。</p>
+        </div>
+    </div>
+    
+    <!-- 游戏音效 -->
+    <audio id="eat-sound" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-game-jump-coin-216.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="game-over-sound" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-player-losing-or-failing-2042.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
